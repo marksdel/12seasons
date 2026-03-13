@@ -44,60 +44,118 @@ function astronomicalSeason(dayOfYear, hemisphere) {
 }
 
 const SEASONS = {
-  winter: {
-    cold:   {
-      name: 'The Absolute Baltic',
-      desc: 'Dangerously cold. Fingers gone. Face gone. Why do we live here. Why.',
+  dublin: {
+    winter: {
+      cold:   { name: 'The Absolute Baltic',   desc: 'Dangerously cold. Fingers gone. Face gone. Why do we live here. Why.' },
+      normal: { name: 'Actual Winter',          desc: 'Grey, cold, dark. Exactly what was promised. At least it\'s honest.' },
+      hot:    { name: 'False Spring',           desc: 'One warm day in February and everyone\'s already outside in a t-shirt. We know how this ends.' },
     },
-    normal: {
-      name: 'Actual Winter',
-      desc: 'Grey, cold, dark. Exactly what was promised. At least it\'s honest.',
+    spring: {
+      cold:   { name: 'Third Winter',           desc: 'You put the good coat away. You told everyone winter was over. Classic mistake.' },
+      normal: { name: 'Grand Stretch',          desc: 'Grand stretch in the evenings, lads. We made it. Someone\'s already doing a BBQ.' },
+      hot:    { name: 'Roaster',                desc: 'Too warm for Ireland. Everyone\'s complaining it\'s too hot now. We can never be pleased.' },
     },
-    hot:    {
-      name: 'False Spring',
-      desc: 'One warm day in February and everyone\'s already in the beer garden. We know how this ends.',
+    summer: {
+      cold:   { name: 'The Betrayal',           desc: 'Technically summer. Wearing a coat. Watching the rain. Resolutely pretending this is fine.' },
+      normal: { name: 'Ah Sure It\'s Grand',    desc: 'A grand day. Not too hot, not too cold. This is actually as good as it gets. Enjoy it.' },
+      hot:    { name: 'An Actual Scorcher',      desc: 'Unprecedented scenes. The country has ground to a halt. Lidl is sold out of paddling pools.' },
     },
-  },
-  spring: {
-    cold:   {
-      name: 'Third Winter',
-      desc: 'You put the good coat away. You told everyone winter was over. Classic mistake.',
-    },
-    normal: {
-      name: 'Grand Stretch',
-      desc: 'Grand stretch in the evenings, lads. We made it. Someone\'s already doing a BBQ.',
-    },
-    hot:    {
-      name: 'The Pollening',
-      desc: 'Warm, sunny, beautiful. Also your eyes won\'t stop watering. Touch grass. Actually don\'t.',
+    autumn: {
+      cold:   { name: 'False Winter',           desc: 'November arrived in October. The heating\'s been on a month. No complaints honestly.' },
+      normal: { name: 'The Long Slide',         desc: 'The clocks went back. The good evenings are gone. Soup is back on the menu.' },
+      hot:    { name: 'Second Summer',          desc: 'An unexpected gift. A warm October day. Savour every second. It ends Sunday. It always ends Sunday.' },
     },
   },
-  summer: {
-    cold:   {
-      name: 'The Betrayal',
-      desc: 'Technically summer on the calendar. Wearing a coat. Resolutely pretending this is fine.',
+
+  london: {
+    winter: {
+      cold:   { name: 'The Big Freeze',         desc: 'The tabloids are losing their minds. Schools closed. Three snowflakes spotted in Croydon.' },
+      normal: { name: 'Actual Winter',          desc: 'Grey, damp, and dark by 4pm. The tube is a health hazard. Business as usual.' },
+      hot:    { name: 'False Spring',           desc: 'One mild week in February and everyone\'s eating lunch outside. We know how this ends.' },
     },
-    normal: {
-      name: 'Actual Summer',
-      desc: 'This is fine. This is genuinely fine. Dare not question it or it will leave.',
+    spring: {
+      cold:   { name: 'Third Winter',           desc: 'The coat came off too soon. It always comes off too soon. Never again. Until next year.' },
+      normal: { name: 'Quite Pleasant Actually', desc: 'Genuinely nice. Parks are full. Everyone\'s acting like this is normal. It is not normal.' },
+      hot:    { name: 'The Pollening',          desc: 'Warm and sunny. Also a biological attack on anyone with a face. Antihistamines sold out nationwide.' },
     },
-    hot:    {
-      name: 'Absolute Scorcher',
-      desc: 'Breaking: Scorcher incoming. Paddling pools sold out. Man spotted with 99. Roads melting.',
+    summer: {
+      cold:   { name: 'British Summer',         desc: 'Technically summer. Practically October. The BBQ stayed in the shed where it belongs.' },
+      normal: { name: 'Intermittently Lovely',  desc: 'Good days, bad days, no pattern. Carry a jacket. Always carry a jacket. This is England.' },
+      hot:    { name: 'Sweltering',             desc: 'The BBC has issued a heat warning. The tube is a furnace. Everyone is coping extremely badly.' },
+    },
+    autumn: {
+      cold:   { name: 'False Winter',           desc: 'The heating\'s on in October and there\'s nothing wrong with that. The conkers are out.' },
+      normal: { name: 'The Descent',            desc: 'The nights are drawing in. Pumpkin spice is everywhere. Accepting the inevitable gracefully.' },
+      hot:    { name: 'Golden Period',          desc: 'A glorious warm autumn. London at its absolute best. Everyone pretending they\'re in a film.' },
     },
   },
-  autumn: {
-    cold:   {
-      name: 'False Winter',
-      desc: 'November arrived in October. The heating\'s been on a month. The clocks went back twice somehow.',
+
+  glasgow: {
+    winter: {
+      cold:   { name: 'Pure Deid Baltic',       desc: 'Absolutely, catastrophically cold. Wind cutting right through you. Pure Baltic, so it is.' },
+      normal: { name: 'Actual Winter',          desc: 'Cold, wet, dark. The Clyde looks apocalyptic. Perfectly normal. On ye go.' },
+      hot:    { name: 'False Spring',           desc: 'A mild January day. The banter on Twitter is insufferable. Enjoy it. It\'s gone tomorrow.' },
     },
-    normal: {
-      name: 'The Descent',
-      desc: 'The nights are drawing in. Accepting the inevitable. Buying soup in bulk.',
+    spring: {
+      cold:   { name: 'Third Winter',           desc: 'Aye right, spring. Classic Scotland. The daffodils are out but so is your thermal vest.' },
+      normal: { name: 'Taps Aff',               desc: 'Twelve degrees and the tops are off. This is Scottish summer. We take what we can get.' },
+      hot:    { name: 'The Pollening',          desc: 'Warm enough to go outside, which means the pollen count is off the charts. Typical.' },
     },
-    hot:    {
-      name: 'Second Summer',
-      desc: 'An unexpected gift. A warm October day. Savour every second. It ends Sunday. It always ends Sunday.',
+    summer: {
+      cold:   { name: 'Scottish Summer',        desc: 'The two weeks of summer everyone warned you about. Brolly out. Spirits unbroken.' },
+      normal: { name: 'Two Weeks of Alright',   desc: 'This is it. This is genuinely it. Get to the park. Get the cans in. Do not waste a second.' },
+      hot:    { name: 'A Pure Belter',          desc: 'An absolute belter of a day. Scotland is unrecognisable. Pure brilliant, so it is.' },
+    },
+    autumn: {
+      cold:   { name: 'Dreich',                 desc: 'Damp, grey, miserable, drizzly. The perfect Scottish word for the perfect Scottish day.' },
+      normal: { name: 'The Descent',            desc: 'The nights are fair drawing in. Stovies weather. Accepting it all with quiet dignity.' },
+      hot:    { name: 'Wee Bonus',              desc: 'A warm October day in Glasgow. An absolute gift. Totally unearned. Absolutely savoured.' },
+    },
+  },
+
+  boston: {
+    winter: {
+      cold:   { name: 'Snowmageddon',           desc: 'Two feet of snow overnight. Logan\'s closed. The T is down. Nobody is even surprised.' },
+      normal: { name: 'Actual Wintah',          desc: 'Cold, grey, brutal. Exactly as advertised. At least the chowdah is good.' },
+      hot:    { name: 'Fool\'s Spring',         desc: 'Fifty degrees in January. Everyone\'s outside in shorts. It\'ll be negative next week. It always is.' },
+    },
+    spring: {
+      cold:   { name: 'Third Wintah',           desc: 'You put the parka away. In April. In Boston. What were you thinking.' },
+      normal: { name: 'Finally',                desc: 'It\'s actually warm. The Red Sox are back. Life has meaning again. About time.' },
+      hot:    { name: 'The Pollening',          desc: 'Warm and sunny across the whole Commonwealth. Also everyone is absolutely destroyed by pollen.' },
+    },
+    summer: {
+      cold:   { name: 'The Betrayal',           desc: 'Technically July. Wearing a fleece. Watching the fog roll in off the harbour. Classic.' },
+      normal: { name: 'Wicked Nice',            desc: 'Wicked nice out. Perfect Hahbahside weather. Get the lobstah rolls. This is living.' },
+      hot:    { name: 'Wicked Pissah Hot',      desc: 'Oppressively, aggressively hot. The humidity is a physical object. Nobody is okay.' },
+    },
+    autumn: {
+      cold:   { name: 'Early Wintah',           desc: 'First frost in October. The parka\'s back. Already? Already.' },
+      normal: { name: 'Leaf Peepah Season',     desc: 'Peak leaf peeping. The whole state is on fire with colour. Absolutely wicked beautiful.' },
+      hot:    { name: 'One Last Summah',        desc: 'One last warm stretch before the darkness. Soak it up. Wintah is coming. It always comes.' },
+    },
+  },
+
+  sydney: {
+    winter: {
+      cold:   { name: 'Bloody Freezing',        desc: 'It\'s 10°C. The city has declared a state of emergency. Everyone is wearing puffer jackets to the beach.' },
+      normal: { name: 'Sydney Winter',          desc: 'Crisp, sunny, beautiful. The rest of the world is suffering. Sydney is quietly smug about this.' },
+      hot:    { name: 'False Summer',           desc: 'A warm July day. Perfect weather. Someone will complain about climate change. They\'re not wrong.' },
+    },
+    spring: {
+      cold:   { name: 'Third Winter',           desc: 'A cold snap in September. The jacarandas are confused. So is everyone else.' },
+      normal: { name: 'Swooping Season',        desc: 'The magpies are back. Do not make eye contact. Do not run. Wear a helmet. Good luck.' },
+      hot:    { name: 'UV Warning',             desc: 'Slip, slop, slap. The UV index is a crime against humanity. SPF 50+ or you will regret this.' },
+    },
+    summer: {
+      cold:   { name: 'The Betrayal',           desc: 'A cool summer\'s day in Sydney. Technically beach weather. Pretending it\'s not disappointing.' },
+      normal: { name: 'Beach Season',           desc: 'This is why people move to Sydney. The harbour is perfect. The beaches are perfect. Everything is perfect.' },
+      hot:    { name: 'Total Melt',             desc: 'Forty degrees. The roads are melting. The bats are falling from the trees. Do not go outside.' },
+    },
+    autumn: {
+      cold:   { name: 'Actually Autumn',        desc: 'A proper cool change has come through. Sydney residents are wearing scarves. To the shops. In April.' },
+      normal: { name: 'The Long Goodbye',       desc: 'Summer\'s fading but not gone. Still warm enough. Holding on. Not ready to let go.' },
+      hot:    { name: 'One More Beach Day',     desc: 'A warm May afternoon. One more beach day. Possibly the last. Definitely not the last, but maybe.' },
     },
   },
 };
@@ -113,7 +171,7 @@ function classify(cityKey, tempC) {
   const diff    = tempC - avg;
   const band    = diff > THRESHOLD ? 'hot' : diff < -THRESHOLD ? 'cold' : 'normal';
   const astro   = astronomicalSeason(dayOfYear, city.hemisphere);
-  const season  = SEASONS[astro][band];
+  const season  = SEASONS[cityKey][astro][band];
 
   return { season: season.name, desc: season.desc, astro, band, avg, temp: tempC, diff };
 }
