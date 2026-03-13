@@ -11,8 +11,8 @@ const PORT = process.env.PORT || 3001;
 
 const CITIES = {
   dublin:  { name: 'Dublin',  lat: 53.3498, lon: -6.2603,   hemisphere: 'north' },
-  london:  { name: 'London',  lat: 51.5074, lon: -0.1278,   hemisphere: 'north' },
-  glasgow: { name: 'Glasgow', lat: 55.8642, lon: -4.2518,   hemisphere: 'north' },
+  london:  { name: 'Lahndan', lat: 51.5074, lon: -0.1278,   hemisphere: 'north' },
+  glasgow: { name: 'Glesgae', lat: 55.8642, lon: -4.2518,   hemisphere: 'north' },
   boston:  { name: 'Boston',  lat: 42.3601, lon: -71.0589,  hemisphere: 'north' },
   sydney:  { name: 'Sydney',  lat: -33.8688, lon: 151.2093, hemisphere: 'south' },
 };
