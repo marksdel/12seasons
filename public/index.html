@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>12 Seasons</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>12 Seasons</h1>
+      <p class="tagline">What season are you <em>actually</em> in?</p>
+    </header>
+
+    <nav class="city-picker" id="city-picker">
+      <button class="city-btn active" data-city="dublin">Dublin</button>
+      <button class="city-btn" data-city="london">London</button>
+      <button class="city-btn" data-city="glasgow">Glasgow</button>
+      <button class="city-btn" data-city="boston">Boston</button>
+      <button class="city-btn" data-city="sydney">Sydney</button>
+    </nav>
+
+    <main id="main">
+      <div class="season-display" id="season-display">
+        <div class="season-number" id="season-number"></div>
+        <h2 class="season-name" id="season-name">Loading…</h2>
+        <p class="season-desc" id="season-desc"></p>
+        <div class="temp-info" id="temp-info"></div>
+      </div>
+    </main>
+
+    <section class="all-seasons" id="all-seasons">
+      <h3>All 12 Seasons</h3>
+      <ol class="season-list" id="season-list"></ol>
+    </section>
+
+    <footer>
+      <p>Weather via <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a>. Updated every 15 minutes.</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
